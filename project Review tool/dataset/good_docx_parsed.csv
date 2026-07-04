@@ -1,0 +1,9 @@
+paragraph_index,text,font_name,font_size,bold,italic,underline,alignment,space_before,space_after,line_spacing,is_heading,heading_level
+0,Deep Learning for Autonomous Navigation,Arial,24.0,True,False,False,CENTER,0.0,0.0,1.0,False,0
+1,A Comprehensive Review of Vision-Based Systems,Arial,14.0,False,True,False,CENTER,0.0,0.0,1.0,False,0
+3,1. Introduction,Arial,18.0,True,False,False,LEFT,12.0,6.0,1.0,False,0
+4,"Autonomous navigation is one of the most critical challenges in modern robotics and artificial intelligence. Over the last decade, computer vision techniques have shifted from hand-crafted feature extractors to deep convolutional neural networks. These learning-based systems enable robots to perceive their surroundings, construct maps, and make decisions in real-time.",Arial,11.0,False,False,False,JUSTIFY,0.0,12.0,1.15,False,0
+5,2. Methodology,Arial,18.0,True,False,False,LEFT,12.0,6.0,1.0,False,0
+6,"We evaluate three distinct deep learning architectures: Convolutional Neural Networks (CNNs), Transformers, and Reinforcement Learning agents. Each architecture is evaluated on its latency, prediction accuracy, and computational resource consumption.",Arial,11.0,False,False,False,JUSTIFY,0.0,12.0,1.15,False,0
+8,3. References,Arial,18.0,True,False,False,LEFT,12.0,6.0,1.0,False,0
+9,"[1] LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436-444.",Arial,10.0,False,False,False,LEFT,0.0,6.0,1.0,False,0
