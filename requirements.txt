@@ -11,3 +11,8 @@ numpy>=1.24.0
 scikit-learn>=1.2.0
 matplotlib>=3.7.0
 tf-keras
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
